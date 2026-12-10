@@ -1,0 +1,8 @@
+{
+  "name": "Cognitive Research Lab",
+  "description": "An interdisciplinary Artificial General Intelligence research platform for investigating scientific principles, mechanisms, falsifiable hypotheses, controlled experiments, and persistent cognitive architectures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
